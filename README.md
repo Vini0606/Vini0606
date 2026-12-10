@@ -1,4 +1,4 @@
-# Vinicius de Paula
+# Vinicius de Paula R Carvalho
 
 Engenheiro de IA na Algarys e graduando em Ciência de Dados e Inteligência Artificial no IESB (conclusão em julho de 2027). Construo sistemas com LLMs que vão para produção — agentes, busca semântica (RAG) e avaliação automatizada — e uso modelagem estatística e machine learning para responder perguntas de decisão. Sou jornalista de formação, o que me ajuda a explicar resultado técnico para quem decide.
 
